@@ -8,6 +8,9 @@ Four players, one ball. Throw, dodge and be first to seven tags against computer
 
 **Play it:** https://seven-tag-gym.vercel.app
 
+
+![seven-tag-gym Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Four-player arena match** — you plus three AI opponents on one court
